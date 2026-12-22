@@ -104,3 +104,9 @@ h1 span,h2 span,.contact-section h2 span{color:#12396e}
 .project-visual.photo-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,20,34,.42),transparent 38%,rgba(7,20,34,.08));pointer-events:none}
 .project-visual.photo-visual .visual-tag{z-index:1;background:rgba(8,24,40,.78);padding:7px 9px;border:1px solid rgba(232,184,0,.65)}
 .project-tools{line-height:1.7;letter-spacing:.04em}
+
+/* Detail bagian laporan praktik */
+.report-visual img{object-position:center 48%}
+.report-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 4px}
+.report-topics span{display:block;padding:9px 10px;background:#f3f7fb;border-left:2px solid #e8b800;color:#294a6e;font-size:10px;font-weight:700;letter-spacing:.035em}
+@media(max-width:640px){.report-topics{grid-template-columns:1fr 1fr}.report-topics span{font-size:9px;padding:8px}}
